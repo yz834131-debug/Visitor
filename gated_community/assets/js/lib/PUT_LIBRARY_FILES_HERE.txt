@@ -1,0 +1,9 @@
+请把下载好的两个文件放在这个文件夹里：
+
+1. qrcode.min.js
+   下载网址：https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js
+
+2. html5-qrcode.min.js
+   下载网址：https://cdnjs.cloudflare.com/ajax/libs/html5-qrcode/2.3.8/html5-qrcode.min.js
+
+放好之后可以删除这个提示文件（PUT_LIBRARY_FILES_HERE.txt）。
